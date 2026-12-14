@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Umbra, Portfolio</title>
+<meta name="description" content="Umbra is a motion-led designer portfolio: a silhouette hero, curated projects, an interactive fan deck and a coverflow gallery. Presented by Zyberlane." />
+<meta property="og:title" content="Umbra, Portfolio" />
+<meta property="og:description" content="A motion-led designer portfolio concept. Presented by Zyberlane." />
+<meta property="og:image" content="./og.jpg" />
+<link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <script type="module" crossorigin src="./main-DeJJ5YQD.js"></script>
+  <link rel="modulepreload" crossorigin href="./style-BE1YwqfL.js">
+  <link rel="stylesheet" crossorigin href="./style-CvVBf3AO.css">
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <span class="loader-label">Selected creations</span>
+    <span class="loader-btn"><span id="loaderNum">000</span> / 100</span>
+    <span class="loader-line"><i id="loaderBar"></i></span>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top">UMBRA</a>
+  <nav aria-label="Primary">
+    <a href="#work">Work</a><a href="#deck">Categories</a><a href="#beyond">Beyond Design</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="liquid" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence id="liqTurb" type="fractalNoise" baseFrequency="0.008 0.012" numOctaves="2" seed="4" result="n"/><feDisplacementMap id="liqMap" in="SourceGraphic" in2="n" scale="0" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main id="top">
+  <section class="hero" id="hero">
+    <div class="hero-stage" id="heroStage">
+      <h1 class="hero-word" id="heroWord" aria-label="Portfolio"><span>P</span><span>O</span><span>R</span><span>T</span><span>F</span><span>O</span><span>L</span><span>I</span><span>O</span></h1>
+      <div class="hero-fig" id="heroFig">
+        <img class="pose pose1" id="pose1" src="./pose1.png" alt="" />
+        <img class="pose pose2" id="pose2" src="./pose1.png" alt="Silhouette portrait of a designer looking up" />
+      </div>
+      <div class="hero-note" id="heroNote">
+        <small>The curator</small>
+        <strong class="n1">Not the<br />subject</strong>
+        <strong class="n2">Look<br />closer.</strong>
+      </div>
+      <div class="scroll-cue" id="cue">Scroll</div>
+    </div>
+  </section>
+
+  <section class="work" id="work">
+    <div class="work-head">
+      <h2 class="split">Curated<br />projects.</h2>
+      <p>A selection of speculative product, poster and motion studies. Every frame is staged, lit and set in type to be read in a single glance.</p>
+    </div>
+    <article class="banner reveal">
+      <img src="./proj-yellow.jpg" alt="Yellow and white sneaker on a yellow banner" loading="lazy" />
+      <span class="banner-word" aria-hidden="true">STRIDE</span>
+      <span class="banner-tag">Just<br />move<br />on.</span>
+      <h3>Stride // Speculative Edition</h3>
+    </article>
+    <div class="grid2">
+      <article class="card red reveal"><div class="ph"><img src="./proj-hang.jpg" alt="Sneakers hanging on laces against orange" loading="lazy" /><b class="big">HANG</b></div><h3>Hangtime // Campaign</h3></article>
+      <article class="card light reveal"><div class="ph"><img src="./proj-white.jpg" alt="White and grey sneaker on white" loading="lazy" /><b class="big outline">FORM</b></div><h3>Form // Product Study</h3></article>
+    </div>
+    <div class="grid2">
+      <article class="card light reveal"><div class="ph"><img src="./proj-red.jpg" alt="Red and white sneakers from above" loading="lazy" /></div><h3>Oxblood // Colourway Study</h3></article>
+      <article class="card dark reveal"><div class="ph"><img src="./proj-dark.jpg" alt="Black sneaker with yellow detail" loading="lazy" /></div><h3>Night Shift // Kinetic Art</h3></article>
+    </div>
+  </section>
+
+  <section class="deck" id="deck">
+    <div class="deck-head">
+      <div><small>03 // Specialisations</small><h2 class="split">Fan deck // disciplines</h2></div>
+      <div class="deck-meta"><span>Interactive fan deck</span><span>Hover &amp; select cards</span></div>
+    </div>
+    <div class="tabs" id="tabs" role="tablist">
+      <button role="tab" data-i="0" class="on">Branding</button>
+      <button role="tab" data-i="1">Posters</button>
+      <button role="tab" data-i="2">3D / AI</button>
+      <button role="tab" data-i="3">Typography</button>
+      <button role="tab" data-i="4">Motion</button>
+    </div>
+    <div class="fan" id="fan">
+      <figure class="fcard" data-i="0"><img src="./deck-branding.jpg" alt="" loading="lazy" /><figcaption><b>Branding</b><span>Identity systems</span></figcaption></figure>
+      <figure class="fcard" data-i="1"><img src="./deck-posters.jpg" alt="" loading="lazy" /><figcaption><b>Posters</b><span>Print and social</span></figcaption></figure>
+      <figure class="fcard" data-i="2"><img src="./deck-3d.jpg" alt="" loading="lazy" /><figcaption><b>3D / AI</b><span>Form and light</span></figcaption></figure>
+      <figure class="fcard" data-i="3"><img src="./deck-type.jpg" alt="" loading="lazy" /><figcaption><b>Typography</b><span>Voice through letters</span></figcaption></figure>
+      <figure class="fcard" data-i="4"><img src="./deck-motion.jpg" alt="" loading="lazy" /><figcaption><b>Motion</b><span>Kinetic type, loops</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="beyond" id="beyond">
+    <h2 class="split small">Beyond design</h2>
+    <div class="cover" id="cover">
+      <div class="ccard"><img src="./bd-1.jpg" alt="Black and white glass building" loading="lazy" /></div>
+      <div class="ccard"><img src="./bd-2.jpg" alt="Black and white tower" loading="lazy" /></div>
+      <div class="ccard"><img src="./bd-3.jpg" alt="Building facade with geometric windows" loading="lazy" /></div>
+      <div class="ccard"><img src="./bd-7.jpg" alt="Neon street in Tokyo" loading="lazy" /></div>
+      <div class="ccard"><img src="./bd-4.jpg" alt="Monochrome high-rise" loading="lazy" /></div>
+      <div class="ccard"><img src="./bd-5.jpg" alt="Apartment building in black and white" loading="lazy" /></div>
+      <div class="ccard"><img src="./bd-8.jpg" alt="Moody portrait in red light" loading="lazy" /></div>
+      <div class="ccard"><img src="./bd-6.jpg" alt="Modern architecture in Seoul" loading="lazy" /></div>
+    </div>
+    <div class="cover-cap"><b id="capT">Capsule Moodset 01</b><span id="capS">Field notes from the street</span></div>
+    <div class="cover-dots" id="dots"></div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-copy">
+      <h2 class="split small">About me</h2>
+      <p>I am an independent graphic designer and creative director dedicated to creating timeless brand identities, typographic systems and high-impact digital experiences.</p>
+      <p>My work sits where quiet layout meets loud motion. I build visual systems that hold up in print, on screen and in the moment someone first scrolls past.</p>
+      <p class="muted">Available for brand, poster, web and motion commissions.</p>
+    </div>
+    <figure class="about-card" id="aboutCard"><img src="./about.jpg" alt="Portrait of a designer in red light and sunglasses" loading="lazy" /></figure>
+  </section>
+
+  <section class="contact" id="contact">
+    <p class="contact-top"><span>Available for freelance</span><span>Worldwide, remote</span></p>
+    <h2 class="lets"><span>Let's</span><span>create</span><span class="dim">something.</span></h2>
+    <ul class="links">
+      <li><a href="mailto:dilux@zyberlane.com"><small>Email</small><b>dilux@zyberlane.com</b></a></li>
+      <li><a href="https://www.instagram.com/dilux.ln" target="_blank" rel="noopener"><small>Instagram</small><b>@dilux.ln</b></a></li>
+      <li><a href="https://github.com/diluxlane" target="_blank" rel="noopener"><small>GitHub</small><b>github.com/diluxlane</b></a></li>
+      <li><a href="https://zyberlane.com" target="_blank" rel="noopener"><small>Studio</small><b>zyberlane.com</b></a></li>
+    </ul>
+    <footer class="foot">
+      <span>Concept project. Placeholder copy and stock imagery.</span>
+      <span class="foot-c"><a href="./credits.html">Credits</a><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="./copyright.html">Copyright</a></span>
+      <span><a href="https://zyberlane.com" target="_blank" rel="noopener">Presented by Zyberlane ↗</a></span>
+      <span class="insp">Inspired by evren.labs</span>
+      <a class="totop" href="#top">Back to top ↑</a>
+    </footer>
+  </section>
+</main>
+</body>
+</html>
